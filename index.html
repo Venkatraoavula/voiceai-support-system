@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VoiceAI Customer Support</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      body { 
+        font-family: 'Inter', sans-serif; 
+        background: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 100%);
+        min-height: 100vh;
+      }
+      /* Custom scrollbar for cleaner look */
+      ::-webkit-scrollbar { width: 6px; }
+      ::-webkit-scrollbar-track { background: transparent; }
+      ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+      ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+      /* 3D & Animation Utilities */
+      .perspective-1000 { perspective: 1000px; }
+      .transform-style-3d { transform-style: preserve-3d; }
+      
+      /* Chunky 3D Buttons */
+      .btn-3d-blue {
+        background-color: #3b82f6;
+        color: white;
+        border-bottom: 4px solid #1d4ed8;
+        transition: all 0.1s;
+      }
+      .btn-3d-blue:active {
+        border-bottom-width: 0px;
+        transform: translateY(4px);
+      }
+      
+      .btn-3d-white {
+        background-color: white;
+        color: #475569;
+        border: 1px solid #e2e8f0;
+        border-bottom: 4px solid #cbd5e1;
+        transition: all 0.1s;
+      }
+      .btn-3d-white:active {
+        border-bottom-width: 0px;
+        transform: translateY(4px);
+      }
+
+      .btn-3d-red {
+        background-color: #ef4444;
+        color: white;
+        border-bottom: 4px solid #b91c1c;
+        transition: all 0.1s;
+      }
+      .btn-3d-red:active {
+        border-bottom-width: 0px;
+        transform: translateY(4px);
+      }
+
+      /* Animations */
+      @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+        100% { transform: translateY(0px); }
+      }
+      .animate-float {
+        animation: float 5s ease-in-out infinite;
+      }
+
+      @keyframes popIn {
+        0% { opacity: 0; transform: scale(0.8) translateY(20px); }
+        70% { transform: scale(1.05) translateY(-5px); }
+        100% { opacity: 1; transform: scale(1) translateY(0); }
+      }
+      .animate-pop-in {
+        animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+      }
+
+      @keyframes pulse-ring {
+        0% { transform: scale(0.9); box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7); }
+        70% { transform: scale(1); box-shadow: 0 0 0 20px rgba(59, 130, 246, 0); }
+        100% { transform: scale(0.9); box-shadow: 0 0 0 0 rgba(59, 130, 246, 0); }
+      }
+      .animate-pulse-ring {
+        animation: pulse-ring 2s infinite;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-50 text-slate-900 overflow-x-hidden">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

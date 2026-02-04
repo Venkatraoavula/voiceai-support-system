@@ -1,0 +1,7 @@
+{
+  "name": "VoiceAI Support System",
+  "description": "A voice-enabled customer support system with AI intent detection and automated ticket management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
